@@ -4,6 +4,10 @@ This 2022 project develops a **reinforcement-learning–based decision system** 
 
 The core goal is to produce an **actionable, location-level planting strategy** (where to plant, in what order, and how much), rather than only reporting abstract performance metrics.
 
+### Contest / venue
+
+This report was prepared for Brown’s **Brown Math Contest for Modeling (BMCM)**: [BMCM page](https://www.dam.brown.edu/siam/bmcm.html).
+
 ### Paper
 
 - **Full report (PDF)**: `BMCM_Urban_Heat_Island___Team_6.pdf`
